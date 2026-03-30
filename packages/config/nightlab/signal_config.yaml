@@ -1,0 +1,8 @@
+regimeBands:
+  riskOn: 0.65
+  neutral: 0.45
+  riskOff: 0.30
+sellOverride: -0.15
+briefingWindow:
+  morningHourKst: 8
+  eveningHourKst: 21

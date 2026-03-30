@@ -1,0 +1,15 @@
+{
+  "name": "chessboard",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev:web": "pnpm --filter @chessboard/web dev",
+    "dev:api": "PYTHONPATH=apps/api/src python3 -m uvicorn app.main:app --reload",
+    "dev:night": "PYTHONPATH=apps/night-runner/src python3 research/runner.py",
+    "dev:ingest": "PYTHONPATH=apps/api/src python3 workers/ingest/run_ingest.py all",
+    "lint": "pnpm --filter @chessboard/web lint",
+    "test": "PYTHONPATH=apps/api/src:apps/night-runner/src python3 -m unittest discover apps/api/tests && PYTHONPATH=apps/api/src:apps/night-runner/src python3 -m unittest discover apps/night-runner/tests",
+    "test:python": "PYTHONPATH=apps/api/src:apps/night-runner/src python3 -m unittest discover apps/api/tests && PYTHONPATH=apps/api/src:apps/night-runner/src python3 -m unittest discover apps/night-runner/tests"
+  }
+}

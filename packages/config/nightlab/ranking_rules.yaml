@@ -1,0 +1,4 @@
+buyThreshold: 0.68
+holdThreshold: 0.45
+topBuyCount: 3
+topRiskCount: 3

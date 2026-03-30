@@ -1,0 +1,3 @@
+position_cap: 0.20
+daily_loss_limit: 0.03
+max_new_intents_per_day: 3

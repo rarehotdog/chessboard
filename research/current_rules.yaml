@@ -1,0 +1,35 @@
+regime_score:
+  liquidity_weight: 0.20
+  rates_usd_weight: 0.25
+  vol_credit_weight: 0.20
+  energy_materials_weight: 0.20
+  thesis_event_weight: 0.15
+
+stock_score:
+  trend_weight: 0.20
+  relative_strength_weight: 0.15
+  mean_reversion_weight: 0.10
+  catalyst_weight: 0.20
+  fundamentals_weight: 0.15
+  valuation_weight: 0.10
+  risk_weight: 0.10
+
+thresholds:
+  buy_regime_min: 60
+  buy_stock_min: 70
+  scale_in_regime_min: 45
+  scale_in_stock_min: 55
+  reduce_regime_max: 40
+  reduce_stock_max: 45
+
+sell_override:
+  spread_collapse_pct: 0.15
+  technical_break_strength: 2
+  thesis_break_penalty: 0.85
+
+ranking:
+  action_weight: 0.30
+  confidence_weight: 0.20
+  catalyst_weight: 0.20
+  downside_risk_weight: 0.20
+  freshness_weight: 0.10
